@@ -1,0 +1,11 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+.app { max-width: 1000px; margin: 24px auto; padding: 12px; }
+header { text-align: center; margin-bottom: 16px }
+main { display: grid; grid-template-columns: 1fr 1fr; gap: 16px }
+.panel { border: 1px solid #ddd; border-radius: 8px; padding: 12px }
+.chat-window { height: 360px; overflow-y: auto; background: #fafafa; padding: 8px; border-radius: 6px }
+.msg { margin-bottom: 8px }
+.msg.user { text-align: right }
+.input-row { display: flex; gap: 8px; margin-top: 8px }
+.input-row input { flex: 1; padding: 8px }
+.image-preview img { max-width: 100%; border-radius: 6px; margin-top: 8px }
